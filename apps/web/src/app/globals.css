@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-2: #ffffff;
+  --surface-tint: #f1f0ec;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --muted: #898781;
+  --hairline: #e1e0d9;
+  --border: rgba(11, 11, 11, 0.1);
+
+  --brand: #12615c;
+  --brand-strong: #0b4643;
+  --brand-tint: #e6f0ee;
+  --on-brand: #ffffff;
+
+  --ai: #4a3aa7;
+  --ai-tint: #efecf9;
+  --ai-text: #4a3aa7;
+
+  --verified: #0ca30c;
+  --verified-text: #006300;
+  --verified-tint: #e6f6e2;
+
+  --warn: #fab219;
+  --warn-text: #92600e;
+  --warn-tint: #fdf1da;
+
+  --crit: #d03b3b;
+  --crit-text: #ad1f1f;
+  --crit-tint: #fbe7e5;
+
+  --series-blue: #2a78d6;
+  --series-orange: #eb6834;
+
+  --font-display: ui-serif, Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-2: #202120;
+    --surface-tint: #242422;
+    --ink: #ffffff;
+    --ink-2: #c3c2b7;
+    --muted: #948f86;
+    --hairline: #2c2c2a;
+    --border: rgba(255, 255, 255, 0.12);
+
+    --brand: #3fa39c;
+    --brand-strong: #5fc0b8;
+    --brand-tint: #113431;
+    --on-brand: #04211f;
+
+    --ai: #9085e9;
+    --ai-tint: #221f3d;
+    --ai-text: #b3aaf0;
+
+    --verified: #0ca30c;
+    --verified-text: #4fce50;
+    --verified-tint: #16291a;
+
+    --warn: #fab219;
+    --warn-text: #fab219;
+    --warn-tint: #332609;
+
+    --crit: #e66767;
+    --crit-text: #ff9d9d;
+    --crit-tint: #341313;
+
+    --series-blue: #3987e5;
+    --series-orange: #d95926;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-tint: var(--surface-tint);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-hairline: var(--hairline);
+  --color-border: var(--border);
+
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-tint: var(--brand-tint);
+  --color-on-brand: var(--on-brand);
+
+  --color-ai: var(--ai);
+  --color-ai-tint: var(--ai-tint);
+  --color-ai-text: var(--ai-text);
+
+  --color-verified: var(--verified);
+  --color-verified-text: var(--verified-text);
+  --color-verified-tint: var(--verified-tint);
+
+  --color-warn: var(--warn);
+  --color-warn-text: var(--warn-text);
+  --color-warn-tint: var(--warn-tint);
+
+  --color-crit: var(--crit);
+  --color-crit-text: var(--crit-text);
+  --color-crit-tint: var(--crit-tint);
+
+  --color-series-blue: var(--series-blue);
+  --color-series-orange: var(--series-orange);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--ai-tint);
+  color: var(--ai-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
